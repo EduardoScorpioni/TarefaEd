@@ -1,0 +1,14 @@
+C:\Users\edusc\Desktop\AulaEd\VETORES\bin\Debug\net10.0\VETORES.exe
+C:\Users\edusc\Desktop\AulaEd\VETORES\bin\Debug\net10.0\VETORES.deps.json
+C:\Users\edusc\Desktop\AulaEd\VETORES\bin\Debug\net10.0\VETORES.runtimeconfig.json
+C:\Users\edusc\Desktop\AulaEd\VETORES\bin\Debug\net10.0\VETORES.dll
+C:\Users\edusc\Desktop\AulaEd\VETORES\bin\Debug\net10.0\VETORES.pdb
+C:\Users\edusc\Desktop\AulaEd\VETORES\obj\Debug\net10.0\VETORES.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\edusc\Desktop\AulaEd\VETORES\obj\Debug\net10.0\VETORES.AssemblyInfoInputs.cache
+C:\Users\edusc\Desktop\AulaEd\VETORES\obj\Debug\net10.0\VETORES.AssemblyInfo.cs
+C:\Users\edusc\Desktop\AulaEd\VETORES\obj\Debug\net10.0\VETORES.csproj.CoreCompileInputs.cache
+C:\Users\edusc\Desktop\AulaEd\VETORES\obj\Debug\net10.0\VETORES.dll
+C:\Users\edusc\Desktop\AulaEd\VETORES\obj\Debug\net10.0\refint\VETORES.dll
+C:\Users\edusc\Desktop\AulaEd\VETORES\obj\Debug\net10.0\VETORES.pdb
+C:\Users\edusc\Desktop\AulaEd\VETORES\obj\Debug\net10.0\VETORES.genruntimeconfig.cache
+C:\Users\edusc\Desktop\AulaEd\VETORES\obj\Debug\net10.0\ref\VETORES.dll

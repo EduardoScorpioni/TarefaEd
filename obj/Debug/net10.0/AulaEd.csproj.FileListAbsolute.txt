@@ -1,0 +1,14 @@
+C:\Users\edusc\Desktop\AulaEd\bin\Debug\net10.0\AulaEd.exe
+C:\Users\edusc\Desktop\AulaEd\bin\Debug\net10.0\AulaEd.deps.json
+C:\Users\edusc\Desktop\AulaEd\bin\Debug\net10.0\AulaEd.runtimeconfig.json
+C:\Users\edusc\Desktop\AulaEd\bin\Debug\net10.0\AulaEd.dll
+C:\Users\edusc\Desktop\AulaEd\bin\Debug\net10.0\AulaEd.pdb
+C:\Users\edusc\Desktop\AulaEd\obj\Debug\net10.0\AulaEd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\edusc\Desktop\AulaEd\obj\Debug\net10.0\AulaEd.AssemblyInfoInputs.cache
+C:\Users\edusc\Desktop\AulaEd\obj\Debug\net10.0\AulaEd.AssemblyInfo.cs
+C:\Users\edusc\Desktop\AulaEd\obj\Debug\net10.0\AulaEd.csproj.CoreCompileInputs.cache
+C:\Users\edusc\Desktop\AulaEd\obj\Debug\net10.0\AulaEd.dll
+C:\Users\edusc\Desktop\AulaEd\obj\Debug\net10.0\refint\AulaEd.dll
+C:\Users\edusc\Desktop\AulaEd\obj\Debug\net10.0\AulaEd.pdb
+C:\Users\edusc\Desktop\AulaEd\obj\Debug\net10.0\AulaEd.genruntimeconfig.cache
+C:\Users\edusc\Desktop\AulaEd\obj\Debug\net10.0\ref\AulaEd.dll
